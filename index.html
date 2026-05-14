@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <link rel="manifest" href="manifest.json">
+<meta charset="UTF-8">
+<meta
+name="viewport"
+content="width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1, user-scalable=no">
+<title>Quiz Pro</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<div id="rankingBox"></div>
+<button id="openRankingBtn">
+🏆 التصنيف العالمي
+</button>
+
+<div id="rankingPopup">
+
+<div id="rankingContent">
+
+<h2>🏆 التصنيف العالمي</h2>
+
+<div id="rankingList"></div>
+
+<button id="closeRanking">
+إغلاق
+</button>
+
+</div>
+
+</div>
+<body>
+  
+
+<!-- شاشة الاسم -->
+<div id="welcome-screen">
+
+<div class="welcome-box">
+
+<h1>لعبه أسألني🥇</h1>
+
+<input
+type="text"
+id="name-input"
+placeholder="اكتب اسمك">
+
+<button id="save-name-btn">
+دخول اللعبة
+</button>
+
+</div>
+
+</div>
+
+<!-- الرسائل -->
+<div id="message-box"></div>
+
+<!-- الخلفية الجانبية -->
+<div id="sidebar-overlay"></div>
+
+<!-- القائمة الجانبية -->
+<div id="sidebar">
+<div id="sidebar-content"></div>
+</div>
+
+<!-- شاشة الخسارة -->
+<div id="lose-popup">
+
+<div class="lose-box">
+
+<h2>❌ إجابة خاطئة</h2>
+
+<button id="retry-question-btn">
+🔁 إعادة السؤال - 10🪙
+</button>
+
+<button id="play-again-btn">
+▶️ اللعب مرة أخرى
+</button>
+
+<button id="back-home-btn">
+🏠 العودة للرئيسية
+</button>
+
+</div>
+
+</div>
+
+<header>
+
+<div class="coins-box">
+
+🪙
+<span id="coins">0</span>
+
+</div>
+
+</header>
+
+<!-- الرئيسية -->
+<section id="home-screen">
+
+<h1 class="title">
+🎯 لعبه أسألني
+ask me
+</h1>
+
+
+<h2 id="player-name"></h2>
+
+<div class="top-buttons">
+
+<button
+id="rewards-btn"
+class="top-btn rewards">
+
+🎁 المكافآت
+
+</button>
+
+<button
+id="achievements-btn"
+class="top-btn achievements">
+
+🏆 الإنجازات
+
+</button>
+
+</div>
+
+<div class="categories">
+
+<div
+class="category-card football"
+data-category="football">
+
+<h3>⚽ كرة القدم</h3>
+
+<div class="progress">
+
+<div
+id="football-progress"
+class="progress-fill">
+
+</div>
+
+</div>
+
+<span id="football-percent">
+0%
+</span>
+
+</div>
+
+<div
+class="category-card general"
+data-category="general">
+
+<h3>🌍 أسئلة عامة</h3>
+
+<div class="progress">
+
+<div
+id="general-progress"
+class="progress-fill">
+
+</div>
+
+</div>
+
+<span id="general-percent">
+0%
+</span>
+
+</div>
+
+<div
+class="category-card cars"
+data-category="cars">
+
+<h3>🏎️ سيارات</h3>
+
+<div class="progress">
+
+<div
+id="cars-progress"
+class="progress-fill">
+
+</div>
+
+</div>
+
+<span id="cars-percent">
+0%
+</span>
+
+</div>
+
+<div
+class="category-card science"
+data-category="science">
+
+<h3>🧪 علوم</h3>
+
+<div class="progress">
+
+<div
+id="science-progress"
+class="progress-fill">
+
+</div>
+
+</div>
+
+<span id="science-percent">
+0%
+</span>
+
+</div>
+
+</div>
+
+<button id="settings-btn">
+⚙️ الإعدادات
+</button>
+
+<div id="settings-menu">
+
+<label class="setting-row">
+
+<span>🔊 الأصوات</span>
+
+<input
+type="checkbox"
+id="sound-toggle"
+checked>
+
+</label>
+
+<label class="setting-row">
+
+<span>⏳ المؤقت</span>
+
+<input
+type="checkbox"
+id="timer-toggle"
+checked>
+
+</label>
+
+<label class="setting-row">
+
+<span>🔔 صوت المؤقت</span>
+
+<input
+type="checkbox"
+id="timer-sound-toggle"
+checked>
+
+</label>
+
+<button id="reset-btn">
+🗑️ حذف البيانات
+</button>
+
+</div>
+
+</section>
+
+<!-- شاشة اللعبة -->
+<section id="quiz-screen">
+
+<div id="menu-btn">
+☰
+</div>
+
+<div id="quiz-menu">
+
+<button id="restart-btn">
+🔄 بدء من جديد
+</button>
+
+<button id="home-btn">
+🏠 الرئيسية
+</button>
+
+</div>
+
+<div class="quiz-top">
+
+<div id="question-label">
+السؤال الأول
+</div>
+
+<div id="timer">
+10
+</div>
+
+</div>
+
+<h2 id="question"></h2>
+
+<div id="answers"></div>
+</section>
+<audio id="bgMusic" loop>
+<source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<button id="musicBtn">
+🎵
+</button>
+<script src="main.js"></script>
+
+</body>
+</html>
